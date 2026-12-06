@@ -2,6 +2,8 @@
 
 This repository contains only the **installers and update files** for Pharos CertPrep, a desktop study app for IT certification exams. Pharos CertPrep includes practice exams, interactive performance-based questions, a study path, a study planner with calendar export, and in-app lectures played through your own licensed access. The source code is not published here.
 
+**Certifications included:** CompTIA A+ Core 1 (220-1201), A+ Core 2 (220-1202), Network+ (N10-009) and Security+ (SY0-701). Pick one when the app starts; each runs as its own study instance.
+
 The app checks this repository's **latest release** for updates, so it can update itself.
 
 ## Download
